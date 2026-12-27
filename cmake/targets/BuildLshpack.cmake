@@ -4,7 +4,7 @@ register_repository(
   REPOSITORY
     litespeedtech/ls-hpack
   COMMIT
-    32e96f10593c7cb8553cd8c9c12721100ae9e924
+    e3d2b4e2cb2f3f99360f8e55260cf52e572b63fc
 )
 
 if(WIN32)
